@@ -1,6 +1,6 @@
 # Privacy Policy – FormCheck
 
-_Last updated: November 30, 2026_
+_Last updated: December 17, 2026_
 
 FormCheck is an AI form coach: it watches your squats, deadlifts, push-ups and pull-ups through your camera, counts reps, scores each rep and flags form faults. This policy explains what data the app uses, where it goes and what is kept. It applies to the Anna App version of FormCheck and to the open-source web version in this repository.
 
@@ -8,7 +8,7 @@ FormCheck is an AI form coach: it watches your squats, deadlifts, push-ups and p
 
 - **Your video never leaves your device.** Pose estimation runs locally in your browser.
 - Only **workout results** (exercise, reps, scores, fault names, dates) are saved, so you can track your progress.
-- The optional **AI Coach** sends those results, never video or images, to an AI model to write a coaching report.
+- The optional **AI Coach** sends those results, never video or images, to an AI model to write a coaching report. It runs only when you tap it, and shows the estimated cost first.
 - There are **no ads, no analytics, no tracking cookies**, and no data is sold or shared for marketing.
 
 ## What data is used
@@ -24,7 +24,7 @@ FormCheck does not ask for your name, email, location or contacts, and does not 
 ## Third parties
 
 - **Anna platform (anna.partners):** hosts the Anna App, stores your workout results in your Anna account and provides the AI model used by the AI Coach. Anna's own terms and privacy policy apply.
-- **Google Cloud Storage:** the pose-detection model file (MediaPipe) is downloaded from `storage.googleapis.com` when the app starts. This is a plain file download; no workout data or video is sent. As with any web request, Google receives your IP address.
+- **Pose-detection models:** in the Anna App version, the models (MediaPipe and MoveNet) ship inside the app, so pose tracking works offline and makes no request to Google or any other third party. In the open-source web version, the MediaPipe model is downloaded from Google's model storage once, when you run `npm install`; if that download failed, the app loads it from Google's servers and the jsDelivr CDN when it starts. These are plain file downloads: no workout data or video is sent, but as with any web request the provider receives your IP address.
 
 ## Health information
 
